@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="com.obiscr.chatgpt.settings.EasyCodeState">
+    <option name="projectFiles" value="$PROJECT_DIR$/components/AddFriendsScreen.js;C:/Users/kassy/Desktop/Zenith/components/AuthScreen.js;C:/Users/kassy/Desktop/Zenith/components/ChatScreen.js;C:/Users/kassy/Desktop/Zenith/components/CreateTaskScreen.js;C:/Users/kassy/Desktop/Zenith/components/FriendsScreen.js;C:/Users/kassy/Desktop/Zenith/components/ProfileScreen.js;C:/Users/kassy/Desktop/Zenith/components/RegistrationScreen.js;C:/Users/kassy/Desktop/Zenith/components/TasksScreen.js;C:/Users/kassy/Desktop/Zenith/lib/supabase.js;C:/Users/kassy/Desktop/Zenith/App.js;C:/Users/kassy/Desktop/Zenith/app.json;C:/Users/kassy/Desktop/Zenith/index.js;C:/Users/kassy/Desktop/Zenith/package-lock.json;C:/Users/kassy/Desktop/Zenith/package.json" />
+  </component>
+</project>
